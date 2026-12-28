@@ -1,0 +1,60 @@
+1495 Morra!
+1496 Saia daqui.
+1497 Tem notícias de Had Ra?
+1498 Ah, avise Had Ra que o feitiço está na Fortaleza Oriental.
+1499 Nat Ta Ra está com minha bengala ancestral. Vá buscá-la para mim.
+1500 Por que voltou sem minha bengala?
+1501 Ótimo, ótimo. Já faz tempo que eu queria isto.
+1502 Agradeço por ter recuperado minha bengala.
+1503 Encontre Dar Ka e diga a ele que quero saber onde está o feitiço, por favor.
+1504 Pedi que procurasse Dar Ka. Se está aqui, é porque não o encontrou. Agora vá.
+1505 Então o Grimório de Relâmpago está na Fortaleza Oriental? É mais longe do que pretendo ir, mas talvez você tenha interesse...
+1506 Encontrou o Grimório de Relâmpago?
+1507 Cruzado.
+1508 Agradeço por me libertar daquele servo das trevas de Necros. O Enganador me tirou a vida, mas vi seus pensamentos. Podemos vencê-los! Um feitiço oculto nas Geleiras os torna vulneráveis. Esta runa vai ajudar você a encontrá-lo.
+1509 Podemos vencê-los! Um feitiço oculto nas Geleiras os torna vulneráveis. Esta runa vai ajudar você a encontrá-lo.
+1510 Outro assassino de Taki Taki? Espero que sua carne seja tão doce quanto a dos outros.
+1511 Pergunte a Go Banda se quer a bengala de volta.
+1512 Aqui está a bengala que procura. Foi muito útil para mim, mas Go Banda deve precisar dela mais do que eu.
+1513 Uma arma anã maldita tirou a vida de meu irmão Ru Bot. Leve este machado e destrua-o por mim no poço de lava das Catacumbas.
+1514 Anda por aí com essa arma só pra zombar de mim! Leve-a e destrua-a antes que eu tenha de achar outro que me obedeça.
+1515 Seu gesto honra a memória de meu irmão. Aceite isto, por favor.
+1516 Agradeço de novo por honrar meu irmão.
+1517 Sua ajuda honraria muito minha linhagem. Antes da vinda das criaturas que vagam eternamente, um totem Vertok se perdeu perto dos povoados humanos. Por favor, devolva-o e restaure a honra e a paz da minha família.
+1518 Tem notícias do totem Vertok?
+1519 Sua bondade não passará despercebida. Agradecemos por devolver o totem e lhe oferecemos isto.
+1520 Mais uma vez, agradecemos.
+1521 Volte, humano. Não há passagem por aqui!
+1522 Está bem. Vamos levá-lo até eles. Mas, se não conseguir curá-los, vai servir de comida para eles.
+1523 Ah! Com o quê? Magia?
+1524 Pelos deuses!
+1525 Eu e meu povo seremos eternamente gratos. Por favor, fique e desfrute da nossa hospitalidade.
+1526 Só me interessa a morte de Nori Doh. Recompensarei quem destruir aquele que maculou a honra da minha família.
+1527 Nada tenho a dizer enquanto Nori Doh viver.
+1528 Os espíritos dos meus ancestrais brincam com a alma de Nori Doh. Agradeço pela agonia dele.
+1529 Mais uma vez, agradeço. A honra da minha família foi restaurada.
+1530 Mais uma dessas bobagens de humanos para ganhar nossa confiança?
+1531 Volte agora.
+1532 (Exclamações de surpresa dos dashers)
+1533 Saudações, sou Neeble Gorbick.
+1534 Contemple-me! Sou Tuba Ron Bib.
+1535 Invadiu nossa terra! Cuidado ou vira comida!
+1536 Alguns de nós não vão gostar da sua visita. Tenha cuidado.
+1537 Somos eficientes. Não desperdiçamos comida nem materiais de construção. Tudo serve aos dashers.
+1538 Antes havia elfos aqui, mas, quando começaram as lutas internas, muitos foram massacrados. Os demais fugiram para outras terras.
+1539 Alguns pensam em usar nossas peles para fazer armaduras. Sentirão as pontas de nossas lâminas nas entranhas e rezarão por uma morte rápida.
+1540 Gostamos dos mortos que caminham tanto quanto vocês. Temos problemas internos a resolver antes de podermos ajudar vocês ou qualquer outro povo além do nosso.
+1541 É incrível o sabor que um broto de salgueiro dá a qualquer prato.
+1542 Gostamos de encontrar ninhos de ogros. Os filhotes são uma iguaria.
+1543 Vocês, humanos, são tão ineficientes. Não é um ataque à sua espécie, só uma observação.
+1544 Nós, dashers, podemos viver até duzentos verões. Ouvi dizer que a sua espécie não tem tanta sorte.
+1545 Os dashers não têm vocação para magos. Já a ferocidade de um guerreiro está no nosso sangue.
+1546 Espuma na boca, olhos vidrados e espasmos são sinais da loucura. Se vir alguém com todos esses sintomas, avise o ancião Gundo Gob. Ele levará os doentes a um lugar seguro onde poderão ser... observados.
+1547 Não tememos a morte. Seu abraço seria o primeiro no caminho para BoobaRorooka.
+1548 Caminhe pelas partes mais escuras da mata e sentirá a serenidade que há ali. Alguns dos que enlouquecem vão até lá para tentar recuperar a razão.
+1549 Nossa espécie veio do deserto, mas se adapta a qualquer modo de vida.
+1550 Fique longe dos criadouros de pupas. Se chegar perto demais, vão matá-lo assim que o virem.
+1551 Dentro de algumas dessas árvores há uma valiosa fonte de alimento. Se conseguir passar da casca, poderá provar por si mesmo.
+1552 Por favor, me deixe em paz.
+1553 Não tenho paciência para você.
+1554 Sem tempo pra falar. Tenho muito a fazer.

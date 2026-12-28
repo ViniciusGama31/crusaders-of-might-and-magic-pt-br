@@ -1,0 +1,63 @@
+1279 Hum... Um cruzado. Meu nome é Morraine.
+1280 Tapei a casa com tábuas e levei o gado para o vizinho. A Legião ameaça tudo o que tenho.
+1281 Por favor, impeça que as forças da Legião invadam nossas terras. Encontre os outros cruzados. Consiga mais ajuda para nós aqui embaixo.
+1282 Mal consigo dormir. Tenho que tentar terminar todo o trabalho antes do pôr do sol e depois fico acordada até tarde da noite, assustada com qualquer barulho.
+1283 Vi vultos escuros voando sobre nós. Não pode ser só imaginação minha. Temos tempos sombrios pela frente.
+1284 Não tenho paciência.
+1285 Deve haver um jeito de apaziguar a Legião. Quem dera levassem o que querem e fossem embora.
+1286 Estamos condenados! Vamos virar lacaios mortos-vivos dos poderes sombrios que governam tudo!
+1287 Parece um guerreiro. Por que não vai até a Fortaleza ver o estrago que pode fazer?
+1288 Tenho fé, ou pelo menos preciso ter, que Celestia e seus cruzados conseguirão nos proteger.
+1289 Não há tempo para conversar. Estou muito ocupada.
+1290 Cuidado perto da Fortaleza. Viram a Legião e seus aliados saqueando os arredores das casas e fazendas.
+1291 As árvores estão morrendo aos poucos e os animais estão cada vez mais raros. É mais uma praga das trevas que querem nos tirar a vida.
+1292 Dizem que muitas lendas vagam por aqui. Espero que sejam heróis bons e poderosos. O mal também tem suas lendas, sabia?
+1293 Perdoe-me, mas estou ocupada.
+1294 Tenho mandado meus pertences para meu sobrinho e minha sobrinha na Cidadela. Espero terminar a mudança logo e poder ir embora daqui.
+1295 Ouse buscar seu destino. Com a combinação certa de inteligência e força, a glória estará ao seu alcance.
+1296 Os espíritos dos mortos gritam e clamam por vingança. Ouço suas almas atormentadas ao pôr do sol.
+1297 Mal posso esperar pra sair destes malditos cânions. Adoraria viver ao ar livre, numa praia ou em planícies onde pudéssemos cultivar melhor a terra. Um mago chamado Budge talvez seja nossa salvação.
+1298 Me deixe em paz.
+1299 Vi Sir Marik na parte oeste da Cidadela.
+1300 Ah, olá, viajante. Sou Ulgar.
+1301 De modo geral, os combates têm sido desgastantes, mas trabalhamos para manter o abastecimento.
+1302 Dá pra ver que passou por muita dificuldade. Descanse um pouco, tome uma cerveja.
+1303 Algumas minas não são seguras. Além dos anões renegados, há outras criaturas abomináveis e perigos que podem ser fatais.
+1304 Nos últimos dois meses, vi mais de um anão ser banido por incitar uma revolta. E agora veja só no que deu.
+1305 Labuta e mais labuta. Preciso voltar ao trabalho.
+1306 Saudações, é um prazer! Sou Belbor.
+1307 Dizem que, além dos combates que vimos, há batalhas colossais acontecendo fora da cidade. Espero que você e os seus estejam se saindo bem.
+1308 Se tiver a chance, prove o pão de pedra. O gosto é melhor que a aparência e a aparência é melhor do que o nome sugere.
+1309 Vivemos aqui em Corantha há mil anos ou mais.
+1310 Com licença, preciso preparar minha remessa de minério para Thurbold.
+1311 Já saí daqui, mas poucas vezes. Prefiro as minas à floresta ou a qualquer outro lugar lá fora.
+1312 Meu irmão Keldrik e a esposa dele, Zoe, são excelentes guerreiros e mineradores. Formam uma ótima dupla quando trabalham em condições perigosas. Queria ter alguém para me dar cobertura.
+1313 Acho que a guerra civil prejudica muito tanto o comércio quanto a mineração.
+1314 A Legião corta as rotas de comércio? Nem devíamos negociar com vocês, humanos.
+1315 Não é de admirar que os elfos tenham abandonado as florestas daqui. Amarelaram feito os próprios cabelos. Eu sabia que um dia iam mostrar sua verdadeira cor.
+1316 Não tenho tempo pra conversa agora!
+1317 Como vocês, humanos, conseguem viver fora do subsolo?
+1318 Você não é daqui, é...?
+1319 Ando inventando um jeito de organizar gemas e moedas. A ideia é separá-las nas pilhas certas de acordo com o peso, o tamanho e o valor.
+1320 Challa já foi ao fundo das minas. Talvez possa falar dos habitantes e perigos de lá.
+1321 Prove a cerveja dos anões. Mas cuidado, o coice é de um golem de granito enfurecido.
+1322 Fora daqui!
+1323 Não acho que mataram o rei Stoneheart. Acho que o levaram para a Fortaleza. Nunca acharam o corpo, sabia? Os rebeldes dos Picaretas de Ferro sabiam o que faziam ao mudar a base para as minas. Controlam os túneis mais ricos, os mais profundos.
+1324 A linhagem real precisa ser preservada a qualquer custo.
+1325 Às vezes, o jeito mais simples de enfrentar o inimigo é ir de frente. Lembre-se disso.
+1326 Perdi os três únicos irmãos que tinha nos combates nas minas.
+1327 Prefiro a armadura de placas a qualquer outro tipo de proteção, mas dizem que existe algo ainda melhor.
+1328 Nossas minas têm minério da melhor qualidade. Ele permite dobrar mais vezes o metal das armas e fazer elos mais justos nas armaduras.
+1329 Chega de conversa. Precisamos é de trabalho.
+1330 Ouvi dizer que armas de impacto, como o martelo, funcionam melhor contra criaturas de pedra ou cristal. A ressonância do golpe aumenta o dano.
+1331 Rathgar faz algumas das melhores armaduras destas terras. Talvez até tenha armas à venda. Não desanime se ele estiver sem mercadoria. Vende tudo depressa.
+1332 Nós, anões, odiamos os mortos-vivos tanto quanto você e os seus. Quando chegar o dia de lutarmos de costas um para o outro contra o inimigo, será um prazer combater ao seu lado.
+1333 Descobri que é melhor levar vários tipos de arma. Cada adversário tem fraquezas que só dá para explorar trocando para a arma certa.
+1334 Dizem que levaram o príncipe Dain às profundezas das minas.
+1335 Os ogros que roubaram o Cetro passaram correndo por mim. Falavam uma língua meio truncada, mas dava para entender. Acho que ouvi dizerem que moravam em algum lugar ao sul da Mata do Crepúsculo.
+1336 Bem-vindo, humano.
+1337 Respeite o elemento terra. Demora a reagir, mas, se despertar sua ira, será devastador e nada poderá detê-lo.
+1338 Se parar para ouvir, a terra e as pedras revelarão seus segredos. Há muito por descobrir no que está oculto.
+1339 Saiba que um comprador sábio e econômico pesquisa os preços. Não conte aos outros anões que eu disse isso. Podem ficar zangados.
+1340 Um anão ou uma anã pode levar um dia ou mais para trançar a barba como se deve. O triplo disso se contar o cabelo também.
+1341 Se achar poções de cura, elas substituem muito bem os feitiços dos sacerdotes.

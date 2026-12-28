@@ -1,0 +1,63 @@
+1087 Saudações! Sou Rodrick.
+1088 Nossos cruzados esmagarão a Legião! Eles nada são diante do nosso poder.
+1089 Foi decretada guerra à Legião dos Caídos. Nunca vi ninguém dessa maldita Legião. Que criaturas são essas?
+1090 Por que me incomoda? Vá embora.
+1091 Saudações! Sou Vance.
+1092 Logo os cruzados retomarão a Fortaleza. Vi os treinos nos pátios e campos.
+1093 Por que ficamos aqui, seguros do alto da nossa importância, enquanto o povo perto da Fortaleza tem que lutar sozinho? Também quero entrar na briga.
+1094 Me deixe em paz.
+1095 Saudações! Sou Ethan.
+1096 Ser um verdadeiro cruzado exige mais que perícia com a espada.
+1097 Sou um mestre espadachim.
+1098 Não tenho tempo para conversar agora.
+1099 Saudações! Sou Devlin.
+1100 Meu tio mora perto da Fortaleza. Espero boas notícias dele.
+1101 Viva a sábia e bela Celestia!
+1102 Não tenho paciência para você.
+1103 Sou Mataeus. Saudações.
+1104 Tudo em paz na Cidadela. Aguardo a vitória dos cruzados sobre as trevas para que todos prosperem.
+1105 Tenho certeza de que Celestia tem um plano para deter essa onda de maldade. Deve envolver um grande ataque à Fortaleza.
+1106 Sem tempo pra conversa. Estou ocupado.
+1107 Sou Colvin. Saudações.
+1108 Estamos em guerra? Nem tinha percebido.
+1109 Peço mil desculpas, mas estou ocupado.
+1110 Sou Zachary. Saudações.
+1111 Tenho visto a disputa entre a Nova Guarda e a Velha Guarda. Nem todos parecem gostar de ver Celestia favorecer os novatos.
+1112 Se for preciso, ajudarei quando chegar a batalha final. Outros fugirão de medo. Eu ficarei firme.
+1113 Devo voltar ao trabalho.
+1114 Sou Farrell. Saudações.
+1115 Espero que Celestia não divida os cruzados. Odiaria ver a Nova Guarda lutar contra a Velha.
+1116 Já viu um beemote enfurecido? Não é uma visão agradável. Se cruzar com um, corra... se conseguir.
+1117 Sem tempo pra conversa. Vá embora.
+1118 Sou Jake. Seja bem-vindo à Cidadela.
+1119 Ainda bem que a Cidadela fica tão longe do perigo. O que faríamos se os cruzados caíssem?
+1120 Precisamos nos unir às outras raças para derrotar a Legião dos Caídos. Unidos, podemos vencer... divididos, eu corro.
+1121 Não quero ser rude, mas devo ir.
+1122 Sou William. Seja bem-vindo à Cidadela.
+1123 Só a dose certa de força aliada aos poderes da magia pode deter as forças do mal que agem aqui.
+1124 Antes de morrer, mate o máximo que puder da escória da Legião. Esse é meu conselho.
+1125 Adeus. Preciso ir.
+1126 Sou Cedric. Seja bem-vindo à Cidadela.
+1127 Ajude a reabrir as rotas de comércio com os anões.
+1128 Tenho visto os cruzados marchando e fazendo manobras. Quanta nobreza e honra demonstram ao defender sua causa!
+1129 Trabalho e mais trabalho. Preciso ir.
+1130 Sou Uthyr. Seja bem-vindo à Cidadela.
+1131 Vi um cruzado enfrentar um kreegalmita de mãos nuas. Foi uma cena incrível. Senti orgulho de ser humano.
+1132 As armas e armaduras daqui são muito bem-feitas. Só os anões de Corantha chegam perto de tamanha perícia.
+1133 Agora não posso conversar. Preciso me preparar para a guerra.
+1134 Escute com muita atenção. Vá até aquele lugar, pegue aquela coisa e coloque dentro da outra coisa. Só assim poderá derrotar... hum... aquele sujeito.
+1135 Na maioria das vezes, Celestia está na sala do trono, bem no interior da Cidadela.
+1136 Vi Sir Gaylan andando perto da sala de reuniões de Celestia. Talvez ainda esteja lá.
+1137 Saudações. Sou Keelin.
+1138 Meus dois filhos são cruzados. Lutam pela glória, pela verdade e pela honra. Acredito que podem fazer a diferença.
+1139 Soube que, quando a Fortaleza foi tomada, a Legião dos Caídos massacrou todo mundo. Dizem que agora aterroriza os campos lá embaixo.
+1140 Me deixe em paz.
+1141 Saudações. Sou Erin.
+1142 Há feras estranhas nas terras selvagens. Sou feliz morando aqui, longe do perigo.
+1143 Não quero ser grosseira, mas preciso voltar ao trabalho.
+1144 Bem-vindo à Cidadela. Sou Mavis.
+1145 Nunca abandone seu coração nem sua causa. São o que faz de um homem um herói... ou um defunto.
+1146 Com licença. Agora não posso falar.
+1147 Sou Tamara. Saudações.
+1148 Eu lhe contaria aventuras e perigos, mas você ficaria pálido e correria atrás da babá.
+1149 Por que me incomoda? Vá embora.

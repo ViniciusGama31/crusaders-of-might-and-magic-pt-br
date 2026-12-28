@@ -1,0 +1,57 @@
+1030 Drake, tenho uma proposta. Ando investigando o paradeiro de feitiços raros e perdidos. Posso lhe dar algumas informações em troca do Martelo de Bolga. Ele está em algum lugar na Mata do Crepúsculo.
+1031 Sem martelo, sem feitiço, senhor.
+1032 Excelente. Descobri que um feitiço de Relâmpago talvez ainda esteja bem escondido nas minas de Corantha. Os anões pouco precisam de magia e decerto não mexeram nele. Pode estar escondido, mas sei que está lá.
+1033 Desejo-lhe boa sorte em suas viagens.
+1034 Saudações. Que bom saber que minha esposa está bem. Diga a ela que estou aqui para ajudar os anões nesta hora difícil. Tenho lutado por Dain nesta guerra civil e ainda tenho assuntos a resolver. Diga que a amo e voltarei assim que puder.
+1035 Que bom revê-lo, Drake.
+1036 Que belo gibão! Agradeça a Katherine por mim, sim? Vou usá-lo hoje à noite no encontro com minha amada Rosanna.
+1037 Hoje é um bom dia. Obrigado, Drake.
+1038 Só me interessa a morte de Nori Doh. Recompensarei quem destruir aquele que maculou a honra da minha família.
+1039 Nada tenho a dizer enquanto Nori Doh viver.
+1040 Os espíritos dos meus ancestrais brincam com a alma de Nori Doh. Agradeço pela agonia dele.
+1041 Mais uma vez, agradeço. A honra da minha família foi restaurada.
+1042 Outro assassino de Taki Taki? Espero que sua carne seja tão doce quanto a dos outros.
+1043 Nat Ta Ra está com minha bengala ancestral. Vá buscá-la para mim.
+1044 Por que voltou sem minha bengala?
+1045 Ótimo, ótimo. Já faz tempo que eu queria isto.
+1046 Agradeço por ter recuperado minha bengala.
+1047 Pergunte a Go Banda se quer a bengala de volta.
+1048 Aqui está a bengala que procura. Foi muito útil para mim, mas Go Banda deve precisar dela mais do que eu.
+1049 Uma arma anã maldita tirou a vida de meu irmão Ru Bot. Leve este machado e destrua-o por mim no poço de lava das Catacumbas.
+1050 Anda por aí com essa arma só pra zombar de mim! Leve-a e destrua-a antes que eu tenha de achar outro que me obedeça.
+1051 Seu gesto honra a memória de meu irmão. Aceite isto, por favor.
+1052 Agradeço de novo por honrar meu irmão.
+1053 Sua ajuda honraria muito minha linhagem. Antes da vinda das criaturas que vagam eternamente, um totem Vertok se perdeu perto dos povoados humanos. Por favor, devolva-o e restaure a honra e a paz da minha família.
+1054 Tem notícias do totem Vertok?
+1055 Sua bondade não passará despercebida. Agradecemos por devolver o totem e lhe oferecemos isto.
+1056 Mais uma vez, agradecemos.
+1057 Encontre Dar Ka e diga a ele que quero saber onde está o feitiço, por favor.
+1058 Pedi que procurasse Dar Ka. Se está aqui, é porque não o encontrou. Agora vá.
+1059 Então o Grimório de Relâmpago está na Fortaleza Oriental? É mais longe do que pretendo ir, mas talvez você tenha interesse...
+1060 Encontrou o Grimório de Relâmpago?
+1061 Tem notícias de Had Ra?
+1062 Ah, avise Had Ra que o feitiço está na Fortaleza Oriental.
+1063 Vou lhe dar o que parece ser uma pedra comum. Na verdade, é uma chave. Perto de um altar de pedra nas profundezas das minas, ela revelará uma sala secreta com um tomo dos anões. Traga-me o tomo, por favor.
+1064 Preciso muito que recupere o tomo. Pode resolver alguns dos problemas recentes daqui.
+1065 Muito obrigado. Prestou um grande serviço a mim e a todo o povo anão. Por favor, aceite isto.
+1066 Obrigado mais uma vez, Drake.
+1067 Meu bom Sir Drake, teria a nobreza de aceitar uma missão perigosa por mim? Aginore, dos Picaretas de Ferro, roubou o escudo da minha família. Por favor, recupere-o. Creio que ele esteja escondido em algum lugar nas Geleiras.
+1068 Não quero lhe dar trabalho, mas tem procurado o escudo que Aginore roubou?
+1069 Agradeço por esse grande feito! Estou em dívida com você. Aceite isto, por favor.
+1070 Devo lhe agradecer mais uma vez, Sir Drake.
+1071 Saudações, Drake. Meu marido está lutando nas minas e ando preocupada com o estado da arma dele. Forjei este machado novo para ele. Pela minha paz de espírito, poderia encontrar Fain e lhe entregar o machado? Obrigada.
+1072 Sei que, para um anão, Fain é bem esquivo, mas tenho certeza de que está lá embaixo nas minas.
+1073 Obrigada, Drake. Tome isto pela ajuda.
+1074 Drake, você é um humano nobre.
+1075 Obrigado, senhor. Minha esposa tinha razão sobre minha arma. Desde que meu último machado quebrou, venho usando este aqui, sem fio. Que alegria poder trocá-lo por outro tão bem-feito!
+1076 Obrigado! Minha mulher vai gostar da minha contagem de abates.
+1077 Drake! Um elemental de pedra enfurecido matou vários guerreiros anões nas minas. Precisamos de você lá. Leve esta poção para ajudá-lo.
+1078 Soube que mais anões perderam a vida. Por favor, ajude!
+1079 Belo trabalho. Você salvou inúmeras vidas.
+1080 Agradeço mais uma vez pelo belo serviço nas minas.
+1081 Tenho um amigo na Cidadela. Chama-se Sir Robert e é cruzado. Lutou ao lado de meu marido, Durin, que morreu na guerra civil. Quero que Robert fique com o martelo dele.
+1082 Ache Sir Robert. Dê-lhe o martelo de Durin.
+1083 Obrigada. É um alívio saber que o martelo ficou com um bom amigo.
+1084 Você é um bom homem, Drake.
+1085 Ah, é triste saber que Durin partiu para o mundo dos mortos. Que seu espírito descanse em paz. Em nome dele, empunharei seu martelo na batalha contra a Legião dos Caídos. Obrigado, Drake. Isto significa muito para mim.
+1086 Obrigado de novo. Ao unir humanos e anões, você cura feridas que nunca deveriam ter sido abertas.

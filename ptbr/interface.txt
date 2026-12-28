@@ -1,0 +1,288 @@
+1000 Nenhum feitiço selecionado
+1001 ---Invencibilidade ativada---
+1002 ---Invencibilidade desativada---
+1505 Brilho Fantasma
+1506 Luz de Tocha
+1507 Resplendor
+1508 Golpe Flamejante
+1509 Bola de Fogo
+1510 Chuva de Meteoros
+1511 Lentidão
+1512 Lentidão em Massa
+1513 Distorção Temporal
+1514 Queimadura de Frio
+1515 Congelamento Súbito
+1516 Prisão Glacial
+1517 Pele de Pedra
+1518 Armadura de Granito
+1519 Semblante de Mármore
+1520 Faíscas
+1521 Relâmpago
+1522 Raios em Cadeia
+1523 Heroísmo
+1524 Sopro do Campeão
+1525 Força dos Reis
+1526 Aliado Espectral
+1527 Herói Espectral
+1528 Campeão Espectral
+1529 Revelação
+1530 Incêndio Sagrado
+1531 Dedos da Justiça
+1532 Ira Divina
+1533 Sifão de Vida
+1534 Drenar Essência
+1535 Devorador de Almas
+1550 Carregando...
+1600 Avançar
+1601 Recuar
+1602 Mover à esquerda
+1603 Mover à direita
+1604 Pular/Subir
+1605 Agachar/Descer
+1606 Girar à esquerda
+1607 Girar à direita
+1608 Olhar para cima
+1609 Olhar para baixo
+1610 Centralizar visão
+1611 Tecla de caminhada
+1612 Atacar
+1613 Defender
+1614 Lançar feitiço
+1615 Falar/Ativar
+1616 Usar item
+1617 Usar poção de cura
+1618 Próxima arma
+1619 Arma anterior
+1620 Próximo feitiço
+1621 Feitiço anterior
+1622 Próximo item
+1623 Item anterior
+1624 Seleção rápida
+1625 Primeira arma
+1626 Segunda arma
+1627 Terceira arma
+1628 Quarta arma
+1629 Ficha do personagem
+1630 Mostrar mapa
+1631 Mostrar diário
+1632 Mostrar inventário
+1633 Modo console
+1634 Ocultar painel
+1635 Mostrar painel
+1636 Salvar rápido
+1637 Carregar rápido
+1638 Capturar tela
+1639 SEM COMANDO
+1674 Sem uso
+1675 Avançar/Recuar
+1676 Arma +/-
+1677 Ataque +/-
+1678 Defesa +/-
+1679 Manobra +/-
+1680 Interação +/-
+1681 Inventário +/-
+1690 Dificuldade
+1691 Escudeiro
+1692 Cavaleiro
+1693 Cruzado
+1700 Sempre correr
+1701 Visão livre com o mouse
+1702 Inverter mouse
+1703 Sensibilidade do mouse
+1704 Eixo Z do mouse:
+1705 Brilho
+1706 Resolução
+1707 Resolução das sombras
+1708 Mostrar legendas
+1709 Efeitos especiais
+1710 Sombras do cenário
+1711 Luz em tempo real
+1712 Texturas animadas de alta qualidade
+1720 Volume dos efeitos
+1721 Volume das vozes
+1722 Volume da música
+1723 Som dos passos
+1732 Configurações do jogo
+1733 Nome do jogador
+1734 Título da partida
+1735 CARREGAR
+1736 <NOVO ARQUIVO>
+1740 Nenhuma
+1741 Baixa
+1742 Média
+1743 Alta
+1750 Detectar recursos de áudio 3D
+1751 Suporte a áudio 3D:
+1766 Jogo carregado
+1767 Falha ao carregar
+1768 Jogo salvo
+1769 Falha ao salvar
+1770 Tem certeza?
+1771 Excluir jogo salvo?
+1772 Sobrescrever jogo salvo?
+1773 já está em uso. Remapear?
+1774 é uma tecla reservada.
+1775 A partida atual será perdida.\nContinuar?
+1776 Selecione pelo menos um\npoder ofensivo.
+1777 Sim
+1778 Não
+1779 Falha ao iniciar
+1780 Áudio 3D
+1800 Padrão
+1900 Jogar
+1901 Carregar
+1902 Salvar
+1903 Novo jogo
+1904 Treino
+1905 Opções
+1906 Carregar ajustes
+1907 Salvar ajustes
+1908 Controles
+1909 Gráficos
+1910 Áudio
+1911 Créditos
+2200 Direção
+2201 Direção técnica
+2202 Direção criativa
+2203 Direção de arte
+2204 Produtor
+2205 Produção
+2206 Programador líder
+2207 Programadores
+2208 Programadores adicionais
+2209 Artista líder
+2210 Artistas
+2211 Artistas adicionais
+2212 Designer líder
+2213 Designers
+2214 Líder de testes
+2215 Testadores
+2216 Áudio
+2217 Música
+2218 Vozes
+2219 Agradecimentos especiais
+2220 Produção executiva
+2221 Cinemáticas
+2300 Cruzado
+2957 Experiência
+2958 Próximo nível em
+2959 Nível
+2960 Força
+2961 Inteligência
+2962 Resistência
+2963 Velocidade
+2964 Multiplicador de dano
+2965 Mana
+2966 Vida
+2967 Tipo
+2968 Resist.
+2969 Dano
+2970 Corte
+2971 Impacto
+2972 Fogo
+2973 Ar
+2974 Terra
+2975 Água
+2976 Mente
+2977 Espírito
+2978 Corpo
+2979 Luz
+2980 Trevas
+2981 Total
+2990 Trompa da Ruína
+2991 Cetro do Rei
+2992 Talismã da Visão Verdadeira
+2993 Colar dos Dashers
+2994 Runa
+2995 Mensagem para Dain
+3000 Espada cerimonial
+3001 Nai de Cador Sul
+3002 Sir Marik na Cidadela
+3003 Matar o ogro
+3004 Sir Nicholas na Cidadela
+3006 Levar ordens a Raven
+3007 Sir Jerrod na Cidadela
+3008 Raven, o batedor
+3009 Destruir os mortos-vivos
+3010 Sir Brennock
+3012 Entregar planos de guerra
+3013 Sir Douglas na Cidadela
+3014 Sir Gaylan na Cidadela
+3015 Destruir a espada maldita
+3016 Sir Reichter na Cidadela
+3018 Mapear as Catacumbas
+3019 Sir Tallus
+3021 Curar a filha doente
+3022 Saurana de Cador Sul
+3024 Notícias de Valasek
+3025 Mercedes de Cador Sul
+3026 Valasek de Cador Sul
+3027 Vingar Asok
+3028 Asok de Cador Sul
+3030 Ajudar o mendigo
+3031 Kevin de Cador Sul
+3033 Encontrar Jasmine
+3034 Falkor de Cador Sul
+3036 Presente de aniversário
+3037 Katherine de Cador Sul
+3038 Rayden na Cidadela
+3039 Achar o metal gravado
+3040 Callub de Cador Sul
+3042 Espada da família
+3043 Sable de Cador Sul
+3045 Martelo de Bolga
+3046 Scott de Cador Sul
+3048 Matar Akk'Norr
+3049 Brrr'Taaka da Mata do Crepúsculo
+3050 Akk'Norr nas Catacumbas
+3051 Bengala ancestral
+3052 Q'Kk da Mata do Crepúsculo
+3053 Rem'Lkk da Mata do Crepúsculo
+3054 Destruir a arma anã maldita
+3055 Nnn'Kiii da Mata do Crepúsculo
+3057 Totem Vr'Tak
+3058 Xuk'Norr da Mata do Crepúsculo
+3060 Feitiço
+3061 Kssk'Lrrr'Vnn da Mata do Crepúsculo
+3062 Rrk'Akk'Nn da Mata do Crepúsculo
+3063 Tomo dos anões
+3064 Norin de Corantha
+3066 Escudo da família
+3067 Belwin de Corantha
+3069 Machado de Fain
+3070 Moria de Corantha
+3071 Fain de Corantha
+3072 Matar o elemental de pedra
+3073 Zagan de Corantha
+3075 Martelo de Durin
+3076 Nadia de Corantha
+3077 Sir Robert na Cidadela
+3097  Missão
+3098  disse
+3099 Concluída:
+3100 Encontrar Celestia
+3101 Trompa da Ruína
+3102 Resgatar o príncipe anão
+3103 Recuperar o Cetro da Regência
+3104 Resgatar o capitão
+3105 Levar a mensagem ao rei anão
+3106 Abrir o portão para os cruzados
+3107 Achar o grimório de Solidificação
+3108 Destruir Necros e sua nau de guerra
+3109 Equipar-se
+3110 Encontre Celestia na Cidadela.
+3111 Vá a Corantha, obtenha a Trompa da Ruína e volte aqui.
+3112 Encontre e resgate o príncipe Dain, mantido prisioneiro nas minas.
+3113 Recupere o Cetro roubado na Mata do Crepúsculo e traga-o de volta.
+3114 Resgate o capitão Ursan nas Geleiras.
+3115 Entregue esta mensagem lacrada ao rei Dain em Corantha.
+3116 Atravesse a Fortaleza e use a Trompa para destruir os Portões do Oeste.
+3117 Encontre o feitiço de Solidificação nas Geleiras para tornar os Enganadores vulneráveis.
+3118 Encontre e mate Necros para pôr fim a esta loucura!
+3119 Consiga equipamento adequado e volte aqui.
+3120 Celestia
+3121 Capitão Ursan
+3122 Príncipe Dain
+3123 Conselheiro anão
+3124 Aerin
+3125 Dasher louco

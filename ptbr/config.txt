@@ -1,0 +1,72 @@
+61440 Abrir
+61441 Salvar como
+61442 Todos os arquivos (*.*)
+61443 Sem título
+61446 um arquivo sem nome
+61457 &Ocultar
+61472 Nenhuma mensagem de erro disponível.
+61473 Tentativa de executar uma operação sem suporte.
+61474 Um recurso necessário estava indisponível.
+61475 Memória insuficiente.
+61476 Ocorreu um erro desconhecido.
+61696 Nome de arquivo inválido.
+61697 Falha ao abrir o documento.
+61698 Falha ao salvar o documento.
+61699 Salvar alterações em %1?
+61700 Falha ao criar um documento vazio.
+61701 O arquivo é grande demais para ser aberto.
+61702 Não foi possível iniciar a impressão.
+61703 Falha ao abrir a ajuda.
+61704 Erro interno do aplicativo.
+61705 Falha na execução do comando.
+61706 Memória insuficiente para executar a operação.
+61707 As entradas do Registro do sistema foram removidas e o arquivo INI, caso existisse, foi excluído.
+61708 Algumas entradas do Registro do sistema ou o arquivo INI não puderam ser removidos.
+61709 Este programa requer o arquivo %s, que não foi encontrado neste sistema.
+61710 Este programa está vinculado à exportação %s, ausente no arquivo %s. Este computador pode ter uma versão incompatível de %s.
+61712 Digite um número inteiro.
+61713 Digite um número.
+61714 Digite um número inteiro entre %1 e %2.
+61715 Digite um número entre %1 e %2.
+61716 Digite no máximo %1 caracteres.
+61717 Selecione um botão.
+61718 Digite um número inteiro entre 0 e 255.
+61719 Digite um número inteiro positivo.
+61720 Digite uma data ou hora, ou ambas.
+61721 Digite um valor monetário.
+61728 Formato de arquivo inesperado.
+61729 %1\nNão foi possível encontrar este arquivo.\nVerifique o caminho e o nome do arquivo.
+61730 O disco de destino está cheio.
+61731 Não foi possível ler %1. Outro usuário abriu o arquivo.
+61732 Não foi possível gravar em %1. O arquivo é somente leitura ou está aberto por outro usuário.
+61733 Ocorreu um erro inesperado ao ler %1.
+61734 Ocorreu um erro inesperado ao gravar em %1.
+61836 Não é possível ler uma propriedade apenas para gravação.
+61837 Não é possível gravar em uma propriedade somente leitura.
+61840 Não foi possível carregar o suporte ao sistema de correio.
+61841 A DLL do sistema de correio é inválida.
+61842 Falha ao enviar a mensagem pelo sistema de correio.
+61856 Nenhum erro ocorreu.
+61857 Ocorreu um erro desconhecido ao acessar %1.
+61858 Não foi possível encontrar %1.
+61859 %1 contém um caminho inválido.
+61860 Não foi possível abrir %1 porque há arquivos demais abertos.
+61861 Acesso negado a %1.
+61862 Um identificador de arquivo inválido foi associado a %1.
+61863 Não foi possível remover %1 porque é a pasta atual.
+61864 Não foi possível criar %1 porque a pasta está cheia.
+61865 Falha ao buscar a posição em %1
+61866 O hardware relatou um erro de entrada ou saída ao acessar %1.
+61867 Ocorreu uma violação de compartilhamento ao acessar %1.
+61868 Ocorreu uma violação de bloqueio ao acessar %1.
+61869 Disco cheio ao acessar %1.
+61870 Tentativa de acessar uma posição após o fim de %1.
+61872 Nenhum erro ocorreu.
+61873 Ocorreu um erro desconhecido ao acessar %1.
+61874 Tentativa de gravar em %1 durante a leitura.
+61875 Tentativa de acessar uma posição após o fim de %1.
+61876 Tentativa de ler %1 durante a gravação.
+61877 %1 tem um formato inválido.
+61878 %1 continha um objeto inesperado.
+61879 %1 contém um esquema incorreto.
+61888 pixels

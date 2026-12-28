@@ -1,0 +1,69 @@
+961 Obrigado, Drake. Com toda a agitação por aqui, acabei esquecendo a espada. Minha esposa, Nai, é uma mulher maravilhosa. Mas seu gênio é mais feroz que o mais rigoroso dos invernos. Às vezes acho que a verdadeira cruzada da família é ela.
+962 Saudações, Drake. Sou Nicholas e espero que possa me ajudar. Soube que um ogro anda aterrorizando as terras perto da fazenda do meu pai. Pode encontrar essa fera e matá-la? Eu o recompensaria por isso.
+963 Como vão suas viagens? Por acaso já encontrou e matou o ogro? As fazendas ficam perto da Fortaleza.
+964 Ah, voltou vitorioso! Aceite isto em reconhecimento à sua bravura.
+965 Obrigado de novo por matar o ogro.
+966 Raven, um batedor, aguarda novas ordens na região da Mata do Crepúsculo. Pode entregar isto a ele, por favor?
+967 Nunca é demais lembrar como é importante encontrar Raven e entregar a mensagem. Inúmeras vidas podem estar em perigo.
+968 Talvez isto seja pouco, mas agradeço pelo que fez. Pode ter ajudado nossa causa mais do que imagina.
+969 Agradeço mais uma vez.
+970 Segundo os relatos, alguns mortos-vivos estão saindo da Fortaleza para atormentar os moradores da cidade. Acabe com qualquer atividade da Legião antes que a situação fuja ao controle.
+971 Se ninguém contiver essa onda de ataques nos arredores da Fortaleza, a Legião dos Caídos pode decidir sair em massa.
+972 Fez bem em conter a Legião dos Caídos. Aqui está sua recompensa por manter estas terras em segurança.
+973 Sua ajuda foi inestimável!
+974 Leve estes planos de guerra a Sir Gaylan, por favor. Vamos atacar os bandidos e preciso da opinião dele.
+975 Depressa! Sei que a hora é esta e não quero perder o dia. Entregue os planos a Gaylan ou darei a tarefa a outro.
+976 Ah, então ele acha que devemos esperar? Pois vou continuar revendo os planos até estarmos prontos. Obrigado. Tome isto.
+977 Obrigado!
+978 Hum. Tudo indica que a execução seria impecável, mas acho que ainda não é hora. Volte a Douglas e diga que devemos adiar os planos. Vou investigar melhor o assunto.
+979 Drake, tenho uma espada maldita. Foi forjada num fogo dos mais cruéis e só um fogo assim pode destruí-la. Se passar pelas Catacumbas, por favor, destrua a espada atirando-a no poço de lava.
+980 Por que ainda não destruiu a espada? Ela pode ser a ruína de todos nós.
+981 Fez bem em destruir a arma. Desde então, descobri que ela devora aos poucos a alma de quem a empunha. Espero que não a tenha usado.
+982 Você parece bem. Como se sente?
+983 Drake, há catacumbas que se estendem por léguas sob a terra. Se as encontrar, faça um mapa e traga-o para nós. Isso pode nos dar uma vantagem no futuro.
+984 Desculpe insistir, mas já achou as Catacumbas? Já mapeou algo?
+985 Excelente trabalho, Drake! Se pudermos usar as Catacumbas, talvez possamos escavar túneis para um cerco e também atacar de frente, se preciso.
+986 Reuni tropas para incursões. Obrigado pelas informações.
+987 Saudações, Drake! Há tempos, cruzados caíram numa emboscada na Mata do Crepúsculo. Levavam poções à Cidadela. Já as demos por perdidas, mas, se as achar, podem ajudar na sua missão.
+988 Não achou as poções? Que pena. Tenho certeza de que lhe seriam úteis.
+989 Ah, recuperou as poções? Ótimo, ótimo. Espero que tenham ajudado você a levar adiante a causa dos cruzados.
+990 Saudações.
+991 Estou aqui à espera de ordens de Sir Jerrod, da Cidadela. Tem notícias?
+992 Jerrod mandou notícias? Tenho certeza de que ele tem uma missão pra mim.
+993 Obrigado. Diga a Jerrod que não vou decepcioná-lo. Viva Celestia! Vivam os cruzados!
+994 Vivam os cruzados!
+995 Olá. Sou Nai e vejo que talvez esteja a caminho da Cidadela. Meu marido, Sir Marik, vai receber uma medalha de bravura e esqueceu a espada cerimonial. Poderia levá-la a ele por mim? Preciso ficar para defender nossas terras.
+996 Por favor, eu imploro, leve a espada a ele. Sei que vai precisar dela em breve. Eu mesma iria, mas já matei meia dúzia de feras que tentaram roubar o gado. Não conte a ele, ou vai ficar preocupado à toa.
+997 Obrigada pela boa ação. Tenho certeza de que ele não vai esquecer sua gentileza. Eu sei que não vou. Aceite isto, por favor.
+998 Obrigada de novo.
+999 Por favor, me ajude. Minha filha está muito doente e, sem magia de cura, pouco posso fazer por ela. Poderia me trazer uma poção de cura? Sei que ela vai se recuperar se tomar uma.
+1000 Por favor, ajude minha filha e a mim!
+1001 Muito obrigada, senhor. Salvou minha filha. Tome isto. É a espada do meu marido. Depois que ele morreu, passei a usá-la no jardim.
+1002 Minha filha e eu agradecemos de coração!
+1003 Meu bom senhor, meu marido não voltou e temo o pior. Ele é comerciante e ficou preso do outro lado da Fortaleza quando ela foi tomada. Por favor, encontre-o. Chama-se Valasek e ia em missão aos anões.
+1004 Tem notícias do meu marido? Prefiro saber que o mataram a continuar sem notícia alguma. Por favor, encontre-o.
+1005 Ah, graças aos céus, ele está vivo! Val tem um coração tão bom. Espero que fique a salvo. Sei que está fazendo o que é certo.
+1006 Mais uma vez, obrigada, Sir Drake.
+1007 Olá, sou Asok. Estou desolado com o roubo de alguns dos meus animais. Os ogros que fizeram isso têm que morrer, mas não sou guerreiro. Por favor, vingue minha vaca, meus dois porcos e minhas seis galinhas! Todos ficaríamos em dívida com você.
+1008 Já achou e matou os ogros que me negaram uma longa vida com meus bichinhos?
+1009 Ah, excelente! Que alegria ter conseguido minha vingança graças a você. Tome isto.
+1010 Não tive mais problemas, obrigado.
+1011 Suplico que me dê umas moedas! Sou pobre e estou com fome.
+1012 Por favor, imploro por umas moedas.
+1013 Obrigado, senhor. É muita bondade sua.
+1014 Ajude-me a encontrar minha esposa, Jasmine. Ela saiu hoje de manhã bem cedo e não voltou. Temo que tenha chegado perto demais da Fortaleza para colher ervas e que o mal que espreita por lá a tenha levado. Ela não quis me ouvir.
+1015 Encontrou Jasmine? Não conseguiria viver sem ela.
+1016 Obrigado, senhor. Espero que ela volte logo. Precisa fazer meu jantar.
+1017 Ah, mais uma vez, obrigado, senhor.
+1018 Olá, Drake. É aniversário do meu irmão Rayden, que mora na Cidadela. Pode levar este presente a ele? Significaria muito para mim.
+1019 Viu Rayden? Mal posso esperar que abra o presente. É um gibão novo.
+1020 Obrigada, Drake. Fico feliz em saber que ele gostou. Tome cuidado em suas aventuras.
+1021 Grata de novo, Drake.
+1022 Sou um comerciante rico e gostaria de pôr as mãos em metais fora do comum. Ouvi dizer que nas Geleiras há um fragmento de metal com entalhes elaborados. Pagaria muito bem por ele ou por algo parecido.
+1023 Não achou o objeto de metal?
+1024 Ah, magnífico! É perfeito. Aqui está.
+1025 Foi muita gentileza sua me ajudar.
+1026 Senhor, preciso da sua ajuda. Meu pai morreu na Fortaleza e com ele se perdeu a espada da família. Nela está gravada toda a nossa linhagem. Quero a espada de volta e daria tudo o que tenho para recuperá-la. Por favor, me ajude.
+1027 Encontrou a espada do meu pai na Fortaleza? Talvez alguém a tenha levado para outro lugar.
+1028 Você é o maior herói de todos! Manteve viva a história da minha família. Agradeço de coração! Tome isto, por favor.
+1029 Agradeço de novo, Sir Drake.

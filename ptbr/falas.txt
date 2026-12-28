@@ -1,0 +1,282 @@
+700 Ele vai ficar apagado por horas.
+701 Então se apresse pra gente voltar ao jogo de dados.
+702 Ei, cadê a minha espada?
+703 É esta?
+704 Mais cuidado da próxima.
+705 Socorro!
+706 Sou Ursan, capitão da Guarda de Elite.
+707 Capitão, é? Devem ter ficado bem satisfeitos com a captura.
+708 Vamos.
+709 Não, preciso achar os outros cruzados. Vá você. Procure Celestia e conte o que viu.
+710 Celestia? A Feiticeira?
+711 Sim. Ela está na Cidadela. Agora vá! É uma ordem!
+712 E desde quando eu me alistei?
+713 Sou Drake. Pode me dar uma carona até a Cidadela?
+714 Claro. Pode subir.
+715 De que montanha você caiu, Drake?
+716 Esbarrei em uns sujeitos da Legião lá na Fortaleza. Queriam que eu ficasse, mas eu tinha outros planos.
+717 É mesmo? Conte como foi...
+718 E que história, Drake. É certo que Celestia vai querer ouvi-lo.
+719 Preciso é do exército dela.
+720 Ursan avisou que você viria. Pode passar.
+721 Celestia está à sua espera.
+722 Você deve ser Drake. Infelizmente, chegou em má hora. Pegue este ouro, compre equipamento e depois volte.
+723 Você nem me conhece.
+724 Ursan sabe julgar o caráter de um homem. Então imagino que eu possa confiar em você...
+725 ...apesar da sua aparência. Agora, depressa!
+726 Você deve ser Drake. Tenho certeza de que conhece a nossa luta.
+727 Desde que tomou a Fortaleza, a Legião inferniza a vida de todos em Ardon. Destrói aldeias, intercepta carregamentos de suprimentos...
+728 E, como se não bastasse, Necros, o líder deles, vem juntando peças de tecnologia antiga para construir uma arma.
+729 Pra quê?
+730 É o que queremos descobrir. Infelizmente, nada podemos fazer até retomarmos a Fortaleza.
+731 Boa sorte. Aquele lugar está trancado a sete chaves.
+732 Existe uma forma de entrar. Com a Trompa da Ruína.
+733 É um artefato poderoso, capaz de romper de uma vez por todas as barreiras da Fortaleza.
+734 Infelizmente, a Trompa está nas mãos dos anões de Corantha.
+735 Precisamos de alguém que convença o rei dos anões a nos emprestar a Trompa.
+736 Espero que não esteja pensando em mim, Celestia. Não levo jeito com as palavras. Quem fala por mim é a espada.
+737 Talvez seja preciso usá-la, Drake. Por isso escolhi você para esta missão.
+738 E, por esse motivo, você receberá o honroso título de cruzado.
+739 Que sorte a minha.
+740 Olá, Drake. Como foi a reunião com Celestia?
+741 Está olhando para o mais novo herói da Cidadela. Pode me levar lá pra baixo?
+742 Claro, suba a bordo. Algo me diz que suas aventuras estão só começando!
+743 Um dia também vou ser cruzado.
+744 Boa sorte!
+745 Alto!
+746 O que o traz a Corantha?
+747 Uma dama chamada Celestia me enviou. Vim trocar umas palavras com o rei do clã Stoneheart.
+748 Diplomata, é? Não parece.
+749 E você também não parece grande ameaça.
+750 Ele é cruzado. Deixe-o passar.
+751 Mas fique avisado. Uma guerra civil assola as profundezas sob estes salões.
+752 Sim, o clã dos Picaretas de Ferro pegou em armas contra o trono. Eles não vão ver sua causa com bons olhos.
+753 Já entendo por que Celestia me mandou.
+754 Saudações. Meu nome é Drake. Celestia me enviou para obter a Trompa da Ruína junto ao seu rei.
+755 Ah, foi?
+756 Sei quanto a Trompa vale pra vocês.
+757 Mas, se os cruzados não detiverem a Legião, a matança vai se alastrar tanto que a guerra civil de vocês vai parecer uma briga de família.
+758 É por isso que o rei Stoneheart precisa...
+759 Não há mais rei Stoneheart.
+760 Ele foi assassinado e seu filho, o príncipe Dain, foi sequestrado.
+761 Neste exato momento, os rebeldes dos Picaretas de Ferro o mantêm preso nas profundezas das minas de Corantha.
+762 Houve um tempo em que as minas eram nosso sustento. Hoje são um campo de batalha.
+763 Eu lhes digo, é obra de um traidor...
+764 Basta!
+765 Se o príncipe estivesse aqui, talvez se dispusesse a lhe emprestar a Trompa da Ruína. Sem ele, não temos autoridade para isso.
+766 Então é melhor eu ir buscá-lo.
+767 Deuses misericordiosos, obrigado! Sou Dain, príncipe de Corantha. Meu resgate não ficará sem recompensa.
+768 Ótimo, tenho um favorzinho a pedir a Vossa Alteza. Conto na subida.
+769 Ouvi o pedido de Drake e acho que devemos lhe conceder a Trompa da Ruína.
+770 Concordamos, Alteza. Mas, como bem sabe, o Cetro da Regência já não está em suas mãos. Sem ele, não podemos atender a esse pedido.
+771 O quê?!
+772 É verdade, Drake. O Cetro legitima minha ascensão ao trono. Sem ele, não posso ser rei de fato.
+773 E onde está esse belo Cetro?
+774 Com os ogros da Mata do Crepúsculo. Eles o roubaram durante a rebelião.
+775 Claro que, se o Cetro fosse recuperado, eu poderia lhe dar a Trompa da Ruína sem problema algum.
+776 É sempre alguma coisa...
+777 Não perca essa trompa. Eu já volto.
+778 Drake, faltam palavras para agradecer por ter recuperado o Cetro. Você é um guerreiro sem igual, um gigante entre os patifes, um...
+779 Tá, tá... E a Trompa?
+780 A Trompa agora está vinculada a você, Drake. Só você pode usá-la.
+781 Boa sorte na luta contra a Legião. Aguardamos boas notícias da linha de frente.
+782 Eu também, Alteza.
+783 Cadê Aerin?
+784 Ela está levando o capitão Ursan e um grupo de cruzados às Geleiras.
+785 Consegui a Trompa. Mas demorou muito mais do que eu pensava.
+786 Que boa notícia, Drake. Eu estava precisando de uma.
+787 O capitão Ursan e vários dos meus melhores cruzados ainda não voltaram da missão nas Geleiras.
+788 Preciso que você os encontre.
+789 É o Drake! Corram!
+790 Você está bem?
+791 Ah, sim. Agradeço, cruzado. Tenho algo que há tempos quero doar à sua causa.
+792 Acredite, há mais por trás desta luta do que parece. Isto deve ajudar você a ver as coisas com clareza.
+793 Valeu!
+794 Drake, você está vivo! Graças aos deuses! Temi pelo pior!
+795 Preciso da sua ajuda. O capitão Ursan desapareceu e vários cruzados foram mortos.
+796 Encontre o capitão e traga-o de volta ao dirigível. Enquanto isso, vou procurar outros sobreviventes.
+797 Tome cuidado, Aerin.
+798 Capitão, o senhor está bem?
+799 A última coisa de que me lembro é do ataque dos titãs do gelo. Viu Gerrard ou Amroth?
+800 Não. Mas encontrei Aerin. Combinamos de nos encontrar no dirigível.
+801 Ótimo. Tenho algo importante para devolver a Celestia.
+802 Drake, precisamos voltar sem você. Quero que leve este pergaminho a Corantha e o entregue ao rei dos anões.
+803 Os cruzados estarão reunidos nos Portões do Oeste da Fortaleza, à espera do seu retorno.
+804 Ah, ótimo.
+805 Então é isso.
+806 Cruzado.
+807 Agradeço por me libertar daquele servo das trevas de Necros. O Enganador me tirou a vida, mas vi seus pensamentos.
+808 Podemos vencê-los! Um feitiço oculto nas Geleiras os torna vulneráveis. Esta runa vai ajudar você a encontrá-lo.
+809 Volte, humano. Não há passagem por aqui!
+810 Escute, posso ajudar. A Legião está controlando seu povo, levando todos à loucura!
+811 Mais uma dessas bobagens de humanos para ganhar nossa confiança?
+812 Insetos.
+813 Volte agora.
+814 Escute! A Legião está enlouquecendo seu povo! Eu sei como curá-los!
+815 Está bem. Vamos levá-lo até eles. Mas, se não conseguir curá-los, vai servir de comida para eles.
+816 Os Enganadores controlam todos esses dashers. Posso dar forma sólida a esses demônios e deixá-los vulneráveis a ataques.
+817 Ah! Com o quê? Magia?
+818 Acertou.
+819 Pelos deuses!
+820 Eu e meu povo seremos eternamente gratos. Por favor, fique e desfrute da nossa hospitalidade.
+821 Rei Dain, voltei da Mata do Crepúsculo. A Legião é mais forte do que pensávamos.
+822 Até seu alto conselho está sob influência dela.
+823 Há um traidor entre vocês.
+826 Que reviravolta terrível! Há outros?
+827 É bem provável. Farei o que puder, mas preciso voltar à Cruzada.
+828 Toda ajuda será bem-vinda.
+829 A propósito, o pergaminho que você entregou estava em branco. O que isso significa?
+830 Que vocês não são os únicos a cair no engano.
+831 Drake!
+832 A nau de guerra de Necros ruma à Cidadela. Posso levá-lo até lá pelo ar.
+833 Vou ficar de guarda no meu dirigível. Boa sorte!
+834 Você salvou Ardon, Drake. Graças a seus esforços, o povo já não precisa viver com medo.
+835 Por isso, concedo a você as medalhas de bravura, justiça e honra e o título de capitão da Guarda de Elite.
+836 Ainda há muito a fazer, mas, por ora, parabéns!
+837 Então você é o encrenqueiro. Aquele que chamam de Drake.
+838 Ando fazendo o maior sucesso entre as aberrações ultimamente.
+839 Algo me dizia que você era especial, guerreiro. Há magia em você. Eu sei. Sou Necros, mestre da Legião dos Caídos.
+840 Então foi você que massacrou minha aldeia, matou minha família...
+841 Eles podem estar mortos, mas ainda têm muito a fazer. Eu controlo o além. Todos que lá entram me servem.
+842 Por pouco tempo.
+843 Deixe o sentimentalismo de lado, mortal. Esta guerra é maior que qualquer aldeia. Está em jogo o próprio poder das Raças Ancestrais, um poder que só eu terei. O que me diz, Drake? Um guerreiro como você me seria útil.
+844 Nem morto.
+845 Isso se arranja.
+846 Hum. Como será que eu chego lá em cima?
+847 Uma chave. Acho que vai ser útil.
+848 E agora, como é que eu saio daqui?
+849 Trancado.
+850 E por que eu ia querer fazer isso?
+851 Não consigo.
+852 Dá pra mover.
+853 Não sai do lugar.
+854 Será que dá pra escalar isso?
+855 Eu empurro?
+856 Lá vamos nós.
+857 Que beleza.
+858 Preciso saber como isso funciona.
+859 Hum...
+860 E agora, o que eu faço?
+861 Só pode ser brincadeira!
+862 Por aqui não dá pra passar.
+863 Parece que falta algo aqui.
+864 O que é isso?
+865 Não vim aqui pra isso.
+866 O que houve aqui?
+867 Tenho mais o que fazer.
+868 Isso pode ser útil.
+869 O que tem dentro dessas coisas?
+870 Acho que preciso de alguma coisa aqui.
+871 É uma bela queda.
+872 Jurava que aqui estava vazio...
+873 Acho que não alcanço.
+874 Acho que não dá pra segurar.
+875 Acho que não dá pra levar.
+876 Preciso de raquetes de neve.
+877 Está derretendo!
+878 Acho que não...
+879 Ih, não...
+880 Ótimo.
+881 Não.
+882 Ah, esses caras de novo, não.
+883 O que fazem aqui?
+884 Não gostei nada disso.
+885 Ninguém me falou nada disso.
+886 Não acredito.
+887 Não me pagam o bastante pra isso.
+888 Pelo menos Necros deixou a coisa interessante.
+889 Se é briga que vocês querem, vou atender com prazer.
+890 Quem quer ser o primeiro?
+891 Quem vai primeiro?
+892 Todos vocês contra mim? Até que é covardia.
+893 Quando quiser.
+894 Quando quiser, estou pronto.
+895 Quem quer dar o primeiro golpe?
+896 À vontade, rapazes.
+897 Quando quiserem, rapazes. A viagem pro cemitério é só de ida.
+898 Devem estar com saudade das suas covas.
+899 Isso vai ser interessante.
+900 Tá brincando.
+901 Aí vem o resto da turma.
+902 Bem que eu senti um cheiro ruim aqui.
+903 Eu sabia que tinha alguma coisa fedendo aqui.
+904 Desculpe. Desta vez, nada de extrema-unção.
+905 Era melhor ter continuado morto.
+906 Tô te fazendo um favor.
+907 Diga adeus a esse aí, Necros.
+908 Deve estar com saudade da sua cova.
+909 Do pó ao pó e da espada à espada.
+910 Diga adeus... de novo.
+911 Nasceu duas vezes, morreu duas vezes.
+912 Você é feio demais.
+913 Estão se multiplicando feito larvas.
+914 Vocês nunca param pra fazer um lanche?
+915 Nunca vi nenhum de vocês rir. Depois que a gente morre, nada tem tanta graça, né?
+916 Perdeu o senso de humor?
+917 Pelo visto, nunca viu um espelho.
+918 Essa é de rachar o bico.
+919 Acho que sua cara caiu faz uns anos.
+920 Faça um pedido, caveirão.
+921 Que colírio pros olhos, hein?
+922 Não quero deixar você sem graça na frente dos outros, mas é o mais cheiroso daqui.
+923 Morto de novo.
+924 Descanse em paz.
+925 Ninguém vai sentir falta dessa cara.
+926 Você fica melhor morto.
+927 Gosto mais de você como cadáver.
+928 Bem-vindo de volta.
+929 E trate de continuar morto!
+930 Desculpe, amigo. Desta vez, nada de extrema-unção.
+931 Diga a Necros que pediu demissão.
+932 Era melhor ter continuado morto.
+933 Boa tentativa.
+934 É o seu funeral... de novo.
+935 Vocês não se cansam de morrer?
+936 De volta pra cova!
+937 Foi mal.
+938 Meu nome é Drake. Talvez já tenha ouvido falar de mim. (E ele o mata.)
+939 Estão vendo minha espada, rapazes? Vou mostrar como funciona.
+940 Vocês já conhecem minha maça?
+941 Tripas de guerreiro no espeto!
+942 Ah, esses caras de novo, não. Espero que não tenham vindo cobrar o que devo a eles.
+943 Essa foi a última alma que você tomou, Necros.
+944 Vou pôr fim a isso, Necros. Do meu jeito.
+945 Engula essa magia!
+946 Disso é que eu gosto!
+947 Tá quente o bastante?
+948 Morra!
+949 Vamos dançar!
+950 Esfrie a cabeça.
+951 Assim funciona.
+952 Vou apresentar meus amigos a você.
+953 Ei, Drake! Haja coragem pra andar às escondidas por esses becos. Pode ter gente perigosa por aqui... como eu. Estou a fim de dar um trato na sua cara. Prefere o olho roxo ou preto? Hahaha!
+954 Olha, aqui entre amigos, acho que não vou muito com a sua cara.
+955 Então voltou pra apanhar mais?
+956 Tire a gente daqui!
+957 Me solte!
+958 Se me ajudar, dou a você tudo o que tenho.
+959 É melhor procurar uma chave.
+960 Veja se consegue sair daqui escalando.
+1480 Drake! Drake, por favor, tire a gente daqui.
+1481 Bom senhor, pode salvar todos nós. Abra a porta. Procure uma chave.
+1482 Drake, sei que temos nossas diferenças, mas, se me soltar, vou recompensá-lo muito bem.
+1483 Há uma saída. Você precisa encontrá-la!
+1484 Depressa, Drake! Acho que estou ouvindo os guardas.
+1485 Ache uma chave, Drake. Sei que tem uma.
+1486 Chegou ao lugar onde dá pra saltar para o outro lado? Tome cuidado. Não é fácil.
+1487 Avance uma mão de cada vez, Drake. Sei que você consegue.
+1488 É melhor pular.
+1489 Ataque! Aprenda a usar a espada.
+1490 Ataque! Aprenda a usar a maça.
+1491 Ataque! Aprenda a usar o martelo.
+1492 Ataque com uma sequência de golpes. Vai pegar seu adversário de surpresa.
+1493 Há muito o que aprender aqui.
+1494 Encontre a saída.
+1555 Sua batalha iluminou todo o horizonte, Drake. Prendemos a respiração, mas logo soubemos que você tinha vencido. O céu clareou de repente e a Legião fugiu de volta para os túneis.
+1556 Eles derrubaram as rochas atrás de si para impedir que os seguíssemos. Mesmo assim, graças a você, acho que não vamos vê-los tão cedo.
+1557 Não sei bem para onde a Arconte fugiu. Na volta dos túneis, vimos membros da Velha Guarda se recuperando.
+1558 Disseram que Celestia e seus leais membros da Guarda de Elite marcharam para o norte, como em retirada.
+1559 Um mistério, sem dúvida. Mas digo uma coisa, meu irmão. Nós, dashers, já não estamos em retirada. Quando voltarmos à Mata do Crepúsculo, vamos expulsar de vez os ogros que restam. Você foi nossa inspiração.
+1560 Então... com Celestia isolada em algum lugar e a Velha Guarda sem capitão, a meu ver só há um homem capaz de reerguer a Cruzada.
+1561 Vou dizer uma coisa. Não sei que tipo de líder vocês veem num brigão como eu, mas bem que eu precisava de um lugar pra pendurar a espada. E até que estou me acostumando com este pedregulho voador.
+1562 Além disso, acho que a Velha Guarda anda precisando de sangue novo.

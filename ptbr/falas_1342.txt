@@ -1,0 +1,63 @@
+1342 Uma força que parece indestrutível nem sempre é. Quase tudo que se faz pode ser desfeito. Basta saber procurar as rachaduras.
+1343 O tempo curará as feridas desta guerra civil. Espero que não se percam mais vidas do que o necessário para trazer nossos irmãos de volta ao lar.
+1344 Saudações, cruzado.
+1345 Não pense que os anões vão ficar de braços cruzados enquanto os mortos-vivos da Fortaleza de vocês, humanos, invadem nossas terras à solta. Vamos revidar, com ou sem os cruzados.
+1346 Antes de entrar em batalha, sempre abençoo os elementos e como algo quente, como entranhas de aranha bem apimentadas. Faz o sangue ferver e atiça os espíritos da batalha.
+1347 Vejo mais mercenários por aqui. Só pode ser guerra. Se bem que uma boa guerra de tempos em tempos não faz mal.
+1348 Prepare-se sempre para lutar em menor número. Busque terreno favorável para evitar emboscadas ou armar as suas. Para um aventureiro solitário, lutar em túneis é ideal para equilibrar as chances.
+1349 Nunca tente agarrar uma fera feldok enfurecida. Ela crava as presas no seu peito antes que você consiga gritar por socorro.
+1350 Nosso povo é e continuará sendo aliado dos cruzados. Mas aquela rainha, ou seja lá o que ela for, precisa colocá-los em ação. Não podemos ficar esperando para sempre.
+1351 Peço mil desculpas, mas estou ocupada.
+1352 Esta guerra civil despedaçou famílias. Num dia, meu irmão está comendo couro de goblin defumado comigo. No outro, matou nossa irmã e fugiu para as minas.
+1353 Saúde e riqueza para você, cruzado.
+1354 Diga aos seus amigos humanos que mexam esses traseiros cobertos de cota de malha e comecem a combater o mal que assola este mundo. Nós, anões, não podemos fazer tudo. Bem, a maior parte podemos, mas tudo, não.
+1355 Alguns amigos meus viajaram até as Geleiras. Dizem que há artefatos escondidos por lá e monstros bizarros à espreita, prontos para devorar o viajante incauto.
+1356 Os humanos têm facilidade para aprender vários ofícios, mas deviam se concentrar mais. Nunca vão dominar uma arte enquanto tentarem dominar todas.
+1357 Já encontrou as criaturas que parecem insetos? Dão sinais de inteligência, mas são uma raça tão violenta.
+1358 Assim que resolvermos toda essa confusão da guerra civil, poderemos nos unir à luta no mundo lá fora.
+1359 Não há tempo para conversar. Estou muito ocupada.
+1360 Mantenha a cabeça no lugar e verá suas habilidades superarem as dos inimigos. Continue lutando pelo que é certo.
+1361 A última coisa que quero ouvir é que os humanos perderam a Fortaleza e não conseguem recuperá-la.
+1362 Valasek falava em negociar nas minas de Corantha. Será que está lá agora?
+1363 Ora, ora, se não é o nosso magnífico libertador!
+1364 Fique à vontade para olhar. Se quiser comprar alguma coisa, é só falar.
+1365 Ah, o melhor ainda está por vir.
+1366 Traga tudo pra nós e poderemos forjar armas... únicas de verdade.
+1367 Imagino que tenha juntado ouro e gemas nas suas viagens. Dê uma olhada nas prateleiras e veja se algo lhe agrada.
+1368 Da próxima vez, tire a saia e me dê uma mão, hein?
+1369 Aposto que agora acha que eu lhe devo uma.
+1370 Desde que eu não tenha que levar você até lá. Quando entrar no castelo, vire à esquerda e depois à direita. Ah, talvez queira isto...
+1371 Com isso, acho que estamos quites.
+1372 Veja o que temos pra você, Drake.
+1373 Volte mais tarde, Drake. Estou trabalhando agora.
+1374 Sua encomenda está ali na mesa.
+1375 Drake, você voltou.
+1376 Não queremos decepcionar nosso cliente favorito.
+1377 Sabe, Drake, você tem um talento pra arranjar encrenca. O que vai querer?
+1378 Claro, fique à vontade.
+1379 Já era hora de aparecer alguém!
+1380 Os malditos Picaretas de Ferro me forçam a fazer armas pra eles.
+1381 Veio cobrar o que lhe devo, hein?
+1382 Entrada proibida.
+1383 Melhor estar atrás de você do que ter que enfrentá-lo, isso é certo.
+1384 Vá embora! Ninguém quer você aqui.
+1385 Saudações, cruzado. Pode passar.
+1386 Alto! Esta é a prisão. Ninguém pode entrar.
+1387 Muito bem, Drake. Celestia está satisfeita, mas precisa de você na Fortaleza agora. Vamos.
+1388 Ah, é você. Veio ficar com toda a glória de novo?
+1389 Ora, se não é o mercenariozinho de Celestia...
+1390 Os aliados do tirano estão atacando!
+1391 Cuidado com o grandalhão!
+1392 Amante do céu!
+1393 Morra, amante do céu!
+1394 Matem os Stoneheart!
+1395 Esse cheiro...
+1396 Carne de verdade.
+1397 Renascidos, às armas!
+1398 O cruzado está aqui!
+1399 Quero a cabeça dele aos meus pés...
+1400 com ou sem o resto do corpo!
+1401 Peguem-no!
+1402 Junte-se a nós ou morra, tanto faz. No fim, você será nosso!
+1403 Seu poder será imenso do outro lado.
+1404 Ataquem!

@@ -1,0 +1,10 @@
+1033:102:title CMM - Configurar vídeo
+1033:102:0 OK
+1033:102:1 Cancelar
+1033:102:2 Renderizador
+1033:102:3 Dispositivo de vídeo
+1033:30721:title Novo
+1033:30721:0 &Novo
+1033:30721:2 OK
+1033:30721:3 Cancelar
+1033:30721:4 A&juda

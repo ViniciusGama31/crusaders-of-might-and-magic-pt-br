@@ -1,0 +1,64 @@
+1215 Já ouviu falar da arma secreta que Necros está construindo? Aposto que é uma Cidadela só dele, feita com magia de uma terra distante.
+1216 O protocolo exige que se curve diante de mim. Aceitarei um leve aceno de cabeça.
+1217 Quando se encontrar com Celestia, repare como ela irradia liderança, graça, beleza e força.
+1218 Honra e fúria na batalha lhe trarão a vitória.
+1219 Hoje em dia, é quase impossível atravessar estas terras sozinho. Procure a proteção dos cruzados. Podemos garantir sua passagem em segurança por estas terras infestadas de bandidos e legionários.
+1220 Deixe que a agressividade guie sua espada. Vai se espantar com a força que pode tirar dela... Esse conselho é de graça.
+1221 Se busca o melhor dos conselhos, consiga uma audiência com Celestia. A sabedoria dela não tem limites.
+1222 Acho alguns dos meus irmãos um tanto convencidos. Não deixe que isso o afaste da luz, meu amigo.
+1223 Não confie nos anões. São movidos pela ganância e veem no dinheiro o verdadeiro caminho da salvação. Isso será a ruína deles.
+1224 Sem tempo pra falar. Estou muito ocupado.
+1225 Treine e cuide dos bons modos. Um dia pode ser um cruzado de verdade.
+1226 Não odeio os cruzados mais velhos. Nem antipatizo com eles. Mas não entendem o que queremos fazer aqui.
+1227 Entregue-se à vontade de Celestia. A mão que o guia e as palavras serenas dela o ajudarão a entender seu papel em tudo isso.
+1228 Não tenho paciência para você.
+1229 Saudações! Sou Casper.
+1230 Não há esperança. Já vi que os cruzados são fortes e corajosos, mas a onda de maldade que se avoluma é muito maior e mais assustadora.
+1231 Estou desarmado. Mesmo se tivesse armas, não poderia lutar contra a Legião. Tenho família pra cuidar.
+1232 Que bom que os cruzados não bateram asas. Sabia que a Cidadela pode se mover?
+1233 Devo ficar mais um pouco.
+1234 Bem-vindo à nossa humilde cidade. Sou Harold.
+1235 Tem algo de suspeito nessa tomada da Fortaleza pela Legião. Será que tiveram ajuda de alguém lá de dentro?
+1236 Minha querida esposa Gianni deu à luz um menino. Espero que um dia ele seja um cruzado.
+1237 Soube que os bandidos levaram tudo o que Stuart tinha consigo. E ele tinha acabado de descer da varanda de casa! Pelo menos não perdeu a vida.
+1238 Por favor, me deixe em paz nestes tempos de desgraça.
+1239 Salve, forasteiro!
+1240 Necros já construiu sua arma secreta. É um portal para o submundo, por onde passam incontáveis mortos-vivos. A prova está lá, na Fortaleza. Ele não teria conseguido tomá-la sem um recurso desses.
+1241 Acho melhor tomar cuidado com as informações falsas. Podem levar você à morte.
+1242 Esta terra está condenada! Os elfos tiveram o bom senso de se esconder ou ir embora de vez. Por que nós, humanos, somos tão burros?
+1243 Já viu um cavaleiro negro? São apavorantes. Se vir um, sugiro que corra.
+1244 Estamos presos. As estradas para o resto do mundo passam pela Fortaleza. Agora a via está fechada.
+1245 Sem dúvida há magia escondida na Fortaleza. Encontre-a e tenho certeza de que será útil nas suas missões.
+1246 Os cruzados atacaram há algum tempo, mas as defesas da Fortaleza eram fortes demais. Como vão conseguir agora?
+1247 Ouvi dizer que há outro continente onde se travam guerras parecidas com esta.
+1248 Meu gado anda sumindo à noite. Celestia precisa mandar mais gente para nos proteger.
+1249 Ouvi dizer que não somos os únicos em apuros. Ardon inteira está em polvorosa.
+1250 Espero que os defensores da Fortaleza estejam a salvo ou tenham sofrido pouco. Ouvi cada história...
+1251 Vi dragões voando. Pelo bem de todos, rezo pra que vão a outro lugar.
+1252 Você esteve na Fortaleza? Tem mais coragem do que parece. Ou talvez menos juízo.
+1253 Eu negociava com os anões. Faziam produtos bons e confiáveis.
+1254 Morro de medo do que pode acontecer com meus filhos. Quem vai acabar com essa loucura?
+1255 Confesso que o que mais me intriga são os elfos. Aonde foram? Espero que não seja um mau presságio.
+1256 Pode comprar equipamento nas várias lojas daqui e também nas da cidade lá embaixo.
+1257 Conheço a Trompa da Ruína. É dos anões da distante Corantha. A viagem pode ser traiçoeira.
+1258 A Trompa da Ruína tem força para derrubar até os portões de um castelo, ou pelo menos é o que dizem. O que acha disso?
+1259 Se procura ogros, siga rumo à Fortaleza. Eles têm dado muito trabalho.
+1260 Raven é um batedor dos cruzados. É furtivo, esperto e quase sempre se esconde no meio do mato fechado.
+1261 Vi Jasmine bem perto das muralhas da Cidadela. Espero que esteja bem.
+1262 Rayden gosta de treinar esgrima lá na área de treinamento.
+1263 Sir Robert é amigo dos anões. Gosta de ficar na entrada da Cidadela, admirando as terras lá embaixo.
+1264 Saudações. Sou Dorine.
+1265 As crianças já nem brincam. Impuseram um toque de recolher para elas. O que vem agora?
+1266 Um conselho. Guarde as costas e não confie em estranhos.
+1267 Prove uma larva cristalizada. Uma delícia!
+1268 Você é um nobre ou um bandido? Desculpe a grosseria, mas é difícil distinguir um do outro nestes tempos perigosos.
+1269 Bem-vindo à nossa terra. Sou Rebecca.
+1270 Quando viajava para o sul, tinha que me agasalhar bem, pois além da floresta há uma geleira de verdade.
+1271 E agora que a Fortaleza caiu nas mãos das trevas?
+1272 Saudações! Que bom ver um rosto mais amigo que o dos nossos novos vizinhos!
+1273 Eu costumava viajar, mas os bandidos tomaram as florestas a sudoeste e agora a Fortaleza.
+1274 Espero que os cruzados deem conta dessa ameaça.
+1275 Temo por nossas vidas agora que estamos entre a Legião dos Caídos e nossos cruzados.
+1276 Ousei me aproximar da Fortaleza e vi vultos horrendos nas ameias.
+1277 Mil mortes a quem tentar nos tirar nosso modo de vida!
+1278 Por favor, pode nos ajudar a trazer a paz a esta terra? Já houve mortes demais.

@@ -1,0 +1,23 @@
+3 As antigas Catacumbas
+4 As antigas Catacumbas
+5 As antigas Catacumbas
+6 Cador Sul
+7 Cidadela de Lady Celestia
+8 Use a Chave de Pedra em mim!
+9 Perigo! A Legião ocupa a Fortaleza adiante
+10 Mata do Crepúsculo
+11 As Geleiras
+12 Corantha
+13 Saia da masmorra! Aqui você vai aprender a equipar e usar seus itens e armas.
+14 Pressione TAB para pegar uma arma. Pressione I para abrir o inventário.
+15 Você precisa encontrar uma chave para abrir esta porta.
+16 Parabéns! A saída está aberta!
+18 Você recebeu o Cetro de Dain e o Colar dos Dashers
+19 Superfície da Mata do Crepúsculo
+20 Aldeia dos Dashers
+21 Para a Fortaleza Oriental e Corantha
+22 Equipe uma arma e ataque o boneco!
+23 Esta chave talvez sirva para abrir portas...
+24 É preciso uma chave para abrir esta porta.
+25 Você recebeu o Talismã da Visão Verdadeira
+26 Você recebeu a Runa da Nave Estelar

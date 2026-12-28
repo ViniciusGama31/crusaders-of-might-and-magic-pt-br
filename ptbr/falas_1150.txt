@@ -1,0 +1,65 @@
+1150 Saudações! Sou Cassandra.
+1151 Os cruzados são nosso futuro e nossa esperança.
+1152 Celestia abre caminho para que as mulheres se tornem cruzadas. Já vi muitas guerreiras nobres que seriam excelentes cruzadas.
+1153 Me deixe em paz.
+1154 Meu nome é Zalana. Bem-vindo.
+1155 Ouvi dizer que os elfos partiram porque já sabiam que as trevas viriam. Isso me dá o que pensar. Com que deuses sombrios será que se aliaram?
+1156 Quem ainda crê nessa conversa de mandato celestial?
+1157 Não tenho paciência.
+1158 Nunca o vi por aqui. Meu nome é Moira.
+1159 A Cidadela foi construída com metais muito peculiares. Será obra de magia?
+1160 Com a crise na Fortaleza e nos arredores, pediram que poupássemos comida e ajudássemos os mais pobres.
+1161 Não há tempo para conversar. Estou muito ocupada.
+1162 Ora, mas que rapaz bonito! Sou Brenna.
+1163 Como alguém consegue sobreviver lá fora? O mal já não tomou o mundo inteiro? O que vamos fazer?
+1164 Não faz muito tempo, houve uma luta perto da torre leste entre cruzados e dracomantes voadores.
+1165 Peço mil desculpas, mas estou ocupada.
+1166 Hum... Você não é daqui. Sou Nealia.
+1167 Antes de tudo isso começar, passou por aqui um velho magro e rijo, de vestes arcanas, acompanhado de um corvo falante. Será que os dois tiveram algo a ver com isso?
+1168 Li nas estrelas. Há mais nisso do que sabemos. Talvez haja uma força mais sombria em ação do que meros legionários.
+1169 Depressa! Estou ocupada.
+1170 Sempre tive uma queda por homens com cicatrizes. Ula, ao seu dispor.
+1171 Chegam bem menos mercadorias. Está tão ruim assim lá embaixo?
+1172 Celestia sabe muito bem o que quer. Cada passo que dá é calculado e tem um propósito preciso.
+1173 Estou ocupada demais pra falar. Quem sabe mais tarde...
+1174 Saudações! Sou Chani.
+1175 Aproveite tudo o que este lugar tem a revelar. Os ensinamentos de Celestia têm sido valiosos para os cruzados e podem ser para você também.
+1176 Não conte a ninguém que eu disse isso, mas há algo de estranho em alguns dos cruzados mais jovens. Será só ingenuidade?
+1177 Até mais.
+1178 Ora, que belo rapaz! Pode me chamar de Rowena.
+1179 Gosto de praticar magia aqui, onde é seguro. Não pretendo invocar um sultão dos efrites nem nada do tipo.
+1180 Com bastante estudo, você pode aprender tudo sobre as terras de Erathia, Ardon e Enroth.
+1181 Volte depois. Estou ocupada.
+1182 Se for sincero de coração, aqui terá refúgio.
+1183 A situação não é tão animadora quanto alguns dos outros cruzados fazem parecer.
+1184 Espero que a experiência acabe com a arrogância. Os novatos nas fileiras dos cruzados têm muito a aprender sobre o que é ser um herói.
+1185 Dou valor à honra e à posição conquistadas por feitos, não por palavras. Mostre quem você é e pare de tagarelar sobre quão admirável é ou pode vir a ser.
+1186 A habilidade com uma arma não faz de ninguém um cruzado. O verdadeiro sentido está no motivo pelo qual você a empunha.
+1187 Não paro de me perguntar se conseguiremos conter essa onda de maldade. A Fortaleza caiu tão depressa.
+1188 Devíamos estar lá fora, defendendo as pessoas que vivem tão perto do perigo. Mas temos ordens de ficar aqui, treinar e esperar.
+1189 Perdi minha família para a onda de trevas. Preciso conter o fogo que arde em mim para manter a cabeça fria quando voltar a enfrentar o inimigo.
+1190 Já ouvi falar dessa arma secreta de Necros. Há quem diga que é uma invenção de Celestia para justificar o "Imposto de Ocupação".
+1191 Gurm não parece tão durão e tampouco é muito esperto, mas já o vi se meter no meio de uma horda de ogros e sair vitorioso. Brindaria à sua bravura em qualquer noite.
+1192 Dizem que dragões saqueiam a região. Eu temeria mais as forças das trevas que, segundo dizem, roubam almas para torturá-las pela eternidade.
+1193 A sorte, ou talvez a habilidade, pode muito bem levá-lo à glória nos dias que virão. Desejo-lhe boa sorte e que a luz o acompanhe.
+1194 Mil vezes bem-vindo se veio se unir à nossa causa.
+1195 Cuide bem da armadura. Um pingo de ferrugem pode abrir uma fenda na pior hora. Aí você nunca mais terá de se preocupar com a manutenção.
+1196 Glória aos deuses da luz e do combate. Que sua espada encontre o verdadeiro inimigo e o derrote.
+1197 Perdoe-me, mas estou ocupado.
+1198 Nunca fuja de um inimigo. Você pode até saber que é a melhor saída, mas o que os outros vão pensar? A honra sempre vem antes da covardia.
+1199 Lutei na Fortaleza quando ela caiu. Muitos bons cruzados, soldados e milicianos morreram naquele dia. E a Legião continua lá, se vangloriando.
+1200 Resista às trevas. O poder mal adquirido é uma tentação perigosa. Ganhe seu sustento. Tempere seu espírito como o ferreiro que dobra cem vezes o aço de uma boa espada. Quanto mais tempo dedicar a forjar seu caráter, mais longe irá no caminho certo.
+1201 Sigo Celestia como sigo os outros cruzados. Ela conquistou seu título e meu respeito.
+1202 Uma espada é um instrumento tão simples para uma tarefa tão complexa. Pense nisso.
+1203 Não há tempo para conversar. Estou muito ocupado.
+1204 Bem-vindo à Cidadela. Que encontre segurança em nossos salões.
+1205 Viva Celestia! Que nos leve à vitória e à glória!
+1206 Pode me achar jovem e inexperiente, mas eu daria conta de um veterano calejado como você.
+1207 Celestia é sábia para a idade que tem. Sabe exatamente que rumo tomar para garantir nosso domínio sobre estas terras.
+1208 Faço parte da nova elite. É bom medir as palavras na minha presença.
+1209 Sempre prefiro a espada ao machado ou ao martelo. Poder empalar meu adversário ou até decepar um braço dele dá gosto de matar.
+1210 Respeito os cruzados mais velhos, mas eles precisam entender que seus métodos, assim como seu título, estão ultrapassados. Deviam se adaptar aos novos tempos.
+1211 Já lutei contra a Legião. São adversários formidáveis, mas, pela graça de Celestia, vamos derrotá-los.
+1212 Nunca enfrentei a Legião. Mal posso esperar para ver o medo nos olhos deles diante da minha ira.
+1213 Os velhos cães deviam dar ouvidos a Celestia. O futuro deles está nas mãos dela.
+1214 Me deixa!

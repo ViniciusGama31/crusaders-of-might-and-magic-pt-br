@@ -1,0 +1,17 @@
+000ef560 Drake, o Cruzado
+000efe94 Em uso: %s
+000effe8 Próx. pág
+000efff4 Pág. anterior
+000f0004 %s x %d (%dpo)
+000f002c %s (%dpo)
+000f00b8 %dpo
+000f0014 Item selecionado
+000f0038 %d de ouro
+000f0048 Mão dir.
+000f0054 Mão esq.
+000f00c0 De missão
+000f2f68 Jogo salvo antigo ou talvez corrompido.
+000f31dc Tem certeza de que quer sair?
+000f008c + %s
+000f0094 + 1 de ouro
+000f00a4 + %d de ouro
